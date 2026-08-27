@@ -30,3 +30,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# jubako
+/jubako
+/dist/
+.DS_Store
